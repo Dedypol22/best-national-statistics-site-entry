@@ -1,7 +1,8 @@
 # Nusantara Stats — Portal Statistik Nasional Indonesia
 
-[![make.fun · best-national-statistics-site-20261126-0539](https://make.fun/badge/best-national-statistics-site-20261126-0539/Dedypol22/best-national-statistics-site-entry/rank.svg)](https://make.fun/best-national-statistics-site-20261126-0539)
-[![Reward](https://make.fun/badge/best-national-statistics-site-20261126-0539/Dedypol22/best-national-statistics-site-entry/reward.svg)](https://make.fun/best-national-statistics-site-20261126-0539)
+[![make.fun · best-national-statistics-site-20261126-0539](https://make.fun/badge/best-national-statistics-site-20261126-0539.svg)](https://make.fun/bounty/best-national-statistics-site-20261126-0539?utm_source=github&utm_medium=readme&utm_campaign=best-national-statistics-site-20261126-0539)
+[![rank](https://make.fun/badge/best-national-statistics-site-20261126-0539/Dedypol22/best-national-statistics-site-entry/rank.svg)](https://make.fun/bounty/best-national-statistics-site-20261126-0539/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-national-statistics-site-20261126-0539)
+[![reward](https://make.fun/badge/best-national-statistics-site-20261126-0539/Dedypol22/best-national-statistics-site-entry/reward.svg)](https://make.fun/bounty/best-national-statistics-site-20261126-0539?utm_source=github&utm_medium=readme&utm_campaign=best-national-statistics-site-20261126-0539)
 
 An independent national statistics portal for Indonesia with real published figures from BPS (Statistics Indonesia) and World Bank, covering 2015–2024.
 
